@@ -1,0 +1,878 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>MXYEPro官网导航页</title>
+<meta name="keywords" content="MXYEPro官网导航页,技术导航,福利导航,资源导航,娱乐导航,MXYEPro导航,网址导航">
+<meta name="description" content="MXYEPro官网导航页,这是一个导航发布页">
+<link rel="stylesheet" id="font-css" href="http://at.alicdn.com/t/font_2701600_loackf4ohps.css?meirifuli.net" type="text/css" media="all">
+</head>
+<body>
+<style>
+a, body, div,footer, h1, h2, h3, h4, h5, h6, header, html, i, img, menu, nav,  p, ul, li {margin: 0;padding: 0;border: 0;font-size: 100%;font: inherit;vertical-align: baseline;list-style: none;}
+ *{ -webkit-tap-highlight-color: rgba(0,0,0,0);-webkit-tap-highlight-color: transparent; /* For some Androids */ }
+*, :after, :before {box-sizing: border-box;}
+a{text-decoration: none;color: #ffffff;-webkit-touch-callout: none;-webkit-user-select: none;-webkit-tap-highlight-color: transparent; outline: none;transition: color .1s ease;}
+html{overflow-x:hidden;font-size: 62.5%;}
+html,body{position: relative;-webkit-tap-highlight-color: rgba(0, 0, 0, 0);}
+body{font-family: "Microsoft Yahei", sans-serif;font-size: 15px;background-color: #f3f5f7;color: #333;background: url(img/bj.webp);background-attachment: fixed;background-repeat: no-repeat;background-size: cover;}
+header{width: 100%;background-color: rgba(255,255,255,1);}
+main{width: 100%;padding: 10px;}
+.max{max-width: 750px;margin: 0 auto;}
+.flex{display: flex;justify-content: space-between;align-items: center;}
+.flex-center{justify-content: center!important;}
+.shadow{background-color: #fff;}
+.header{height: 60px;}
+.header h1{font-size: 18px;}
+.notice{width: 100%!important;margin: 0 auto 10px!important;padding: 10px;border-radius: 5px!important;background-color: rgba(254,168,2,.15)!important;}
+.notice i {font-size: 15px;color: #FEA802;}
+.notice marquee {width: calc(100% - 25px);}
+.notice h2 {font-size: 15px;color: #FEA802;}
+.app{width: 100%;padding: 15px 10px 10px;margin: 0 auto 10px;background-color: #fff;border-radius: 5px;}
+.app-meta{padding: 10px 0 25px;}
+.app-meta h1{font-size: 16px;color: #000;}
+.app-meta h1 i{font-size: 16px;color: #06f;margin: 0 5px 0 0;}
+.app-meta h2{font-size: 14px;color: #999;}
+.app ul{flex-wrap: wrap;justify-content: flex-start!important;}
+.app-item{width: calc(50% - 5px);margin: 0 10px 15px 0;padding: 10px;background-color: #f3f5f7;border-radius: 5px;overflow: hidden;}
+.app-item img {width: 26px;height: 26px;border-radius: 100%;overflow: hidden;}
+.app-item h1 {width: calc(100% - 56px);font-size: 14px;font-weight: bold;color: #666;}
+.app-item i {font-size: 20px;color: #ccc;}
+.app-item:nth-child(2n){margin: 0 0 15px 0;}
+@font-face {
+  font-family: 'Pixel';
+ 
+  font-weight: normal;
+  font-style: normal;
+}
+html,body {
+	margin: 0;
+	width: 100%;
+	background-color: #eff3f6;
+	position: relative;
+	overflow-x: hidden;
+}
+html {
+	--frame-width: 380px;
+	--frame-height: 550px;
+}
+
+body {
+	font-family: -apple-system,sans-serif;
+	background-image: url(img/bg.jpg);
+	background-size: cover;
+	background-position: 50% 50%;
+	background-repeat: no-repeat;
+	color: #03081a;
+	-webkit-user-select: none;
+	user-select: none;
+}
+h1,h2,h3,h4,p {
+	margin: 0;
+}
+
+.wrap {
+	position: relative;
+	width: var(--frame-width);
+	margin: 0 auto;
+	top: 20%;
+	/* transform: translate(-50%,-50%); */
+}
+.hand-back,
+.hand-front {
+	position: absolute;
+	left: 78%;
+	top: calc(100% - 210px);
+	width: calc( var(--frame-width) * 2.8);
+	height: calc( var(--frame-width) * 2.8 * .925 );
+	background-size: cover;
+}
+.hand-back {
+	z-index: 1;
+	background-image: url(img/hand-back.png);
+	
+}
+.hand-front {
+	z-index: 3;
+	background-image: url(img/hand-front.png);
+}
+.menu-frame {
+	position: relative;
+	z-index: 2;
+	height: var(--frame-height);
+	background-color: #fff;
+	transform: rotate(-15deg);
+}
+.menu-frame::after,
+.menu-frame::before {
+	content: '';
+	position: absolute;
+	left: 0;right: 0;
+	padding-top: 4.2%;
+	-webkit-mask-size: 100% auto;
+	-webkit-mask-repeat: no-repeat;
+	background-color: #fff;
+}
+.menu-frame {
+	bottom: 99.5%;
+	-webkit-mask-image: url(img/border-t-mask.png);
+}
+.menu-frame::after {
+	top: 99.5%;
+	-webkit-mask-image: url(img/border-b-mask.png);
+	-webkit-mask-position: 0 100%;
+}
+.menu-frame.mask,
+.menu-frame.mask::after,
+.menu-frame.mask {
+	background-color: #000;
+}
+.menu-frame.mask {
+	z-index: 0;
+	position: absolute;
+	left: 0;top: 0;
+	width: 100%;
+	filter: opacity(.05) blur(2px);
+	transform: rotate(-15deg) translate(-12%,12%);
+}
+.menu {
+	filter: drop-shadow(0 0 10px rgba(135,135,145,.18));
+}
+.menu .inner {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+}
+.menu-head {
+	padding: 15px 20px 20px;
+	position: relative;
+}
+.menu-title {
+	position: relative;
+	z-index: 1;
+	display: inline-block;
+}
+.menu-title {
+	content: '';
+	position: absolute;
+	left: -2px;
+	right: -2px;
+	bottom: 5px;
+	height: 10px;
+	background-color: #ffa3bc;
+	z-index: -1;
+}
+.menu-info {
+	color: #878b99;
+}
+.menu-list {
+	padding:10px 20px;
+}
+.menu-item {
+	display: flex;
+	align-items: center;
+	font-family: "Pixel";
+	padding: 10px 0;
+}
+.menu-item::after {
+	content: '';
+	display: block;
+	flex: 1;
+	border-top: 1px dotted #d5d6de;
+	order: 2;
+	margin: 0 20px;
+}
+.menu-item .menu-name {
+	font-weight: normal;
+	order: 1;
+	letter-spacing: 1px;
+}
+.menu-item .menu-price {
+	order: 3;
+}
+.menu-price .num {
+	font-weight: 600;
+	font-size: 20px;
+}
+.store-img {
+	width:80px;
+	height:80px;
+	margin-right: 20px;
+}
+.store {
+	display: flex;
+	align-items: center;
+	margin-top:auto;
+	padding: 20px;
+	position: relative;
+}
+.store: {
+	content: '';
+	position: absolute;
+	left: 20px;
+	right: 20px;
+	top: 0;
+	height: 4px;
+	background-color: #d5d6de;
+}
+.store-info p {
+	margin: 5px 0 0;
+	font-size: 12px;
+	color: #878b99;
+}
+footer {
+	padding:20px 0;
+	text-align: center;
+	font-size: 12px;
+	color: rgba(0,0,0,.25);
+	letter-spacing: 1px;
+	position: absolute;
+	left: 0;right: 0;bottom: 0;
+	text-align: center;
+}
+@media screen and (max-width: 480px) {
+	html {
+		--frame-width: 90%;
+		--frame-height: 550px;
+	}
+	.wrap {
+		top: 50%;
+		transform: translateY(-50%);
+	}
+	.menu-frame {
+		transform: rotate(0);
+	}
+	.menu-frame.mask {
+		display: none;
+	}
+	.hand-back,
+	.hand-front {
+		display: none;
+	}
+}
+
+/* ===== 目录分组导航 ===== */
+.toc{position:sticky;top:0;z-index:50;display:flex;gap:6px;flex-wrap:wrap;
+	background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
+	padding:10px;border-radius:5px;margin:0 auto 10px;max-width:750px;}
+.toc a{flex:1 1 25%;min-width:52px;text-align:center;padding:8px 4px;font-size:12px;color:#666;
+	background:#f3f5f7;border-radius:5px;transition:all .15s ease;}
+.toc a.active{background:#FEA802;color:#fff;}
+.toc-toggle{flex:1 1 25%;min-width:52px;text-align:center;padding:8px 4px;font-size:12px;color:#FEA802;
+	background:#fff;border:1px solid #FEA802;border-radius:5px;cursor:pointer;transition:all .15s ease;}
+.toc-toggle:active{background:#FEA802;color:#fff;}
+.toc.collapsed .toc-item:not(.toc-keep){display:none;}
+@media screen and (max-width:480px){
+	.toc a,.toc-toggle{flex:1 1 33%;font-size:12px;padding:7px 2px;}
+}
+.app, .mtext{scroll-margin-top:70px;}
+
+/* ===== 底部音乐播放器 ===== */
+body{padding-bottom:96px;}
+.mplayer{position:fixed;left:0;right:0;bottom:0;z-index:999;
+	background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
+	box-shadow:0 -4px 18px rgba(0,0,0,.12);padding:10px 14px 12px;}
+.mplayer .mp-inner{max-width:750px;margin:0 auto;display:flex;align-items:center;gap:12px;}
+.mplayer .mp-progress{position:absolute;left:0;top:0;height:3px;width:100%;background:rgba(0,0,0,.08);cursor:pointer;}
+.mplayer .mp-progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#FEA802,#ff7a9c);border-radius:0 3px 3px 0;}
+.mplayer .mp-cover{width:48px;height:48px;border-radius:50%;flex:0 0 48px;object-fit:cover;
+	background:linear-gradient(135deg,#ffa3bc,#FEA802);display:flex;align-items:center;justify-content:center;
+	font-size:20px;color:#fff;overflow:hidden;animation:mpSpin 12s linear infinite;animation-play-state:paused;}
+.mplayer.playing .mp-cover{animation-play-state:running;}
+@keyframes mpSpin{to{transform:rotate(360deg);}}
+.mplayer .mp-info{flex:1;min-width:0;}
+.mplayer .mp-title{font-size:15px;font-weight:600;color:#222;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.mplayer .mp-artist{font-size:12px;color:#999;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.mplayer .mp-ctrl{display:flex;align-items:center;gap:14px;}
+.mplayer .mp-btn{width:36px;height:36px;border:none;background:none;cursor:pointer;color:#333;
+	display:flex;align-items:center;justify-content:center;font-size:18px;}
+.mplayer .mp-btn.main{width:42px;height:42px;border-radius:50%;background:#FEA802;color:#fff;font-size:18px;}
+.mplayer .mp-time{font-size:11px;color:#aaa;min-width:74px;text-align:right;}
+
+/* ===== 底部文字展示区 ===== */
+.mtext{max-width:750px;margin:0 auto 12px;background:#fff;border-radius:5px;padding:15px;}
+.mtext .mtext-head{display:flex;align-items:center;gap:6px;font-size:15px;font-weight:600;color:#222;margin-bottom:10px;}
+.mtext .mtext-head i{color:#FEA802;}
+.mtext .mtext-body{font-size:13px;color:#666;line-height:1.8;}
+.mtext .mtext-body p{margin:0 0 6px;}
+.mtext .mtext-scroll{margin-top:10px;padding-top:10px;border-top:1px dotted #d5d6de;font-size:12px;color:#999;}
+.mtext .mtext-foot{text-align:center;font-size:12px;color:rgba(0,0,0,.28);margin-top:10px;letter-spacing:1px;}
+
+</style>
+<header>
+    <div class="header max flex flex-center">
+        <h1>官网导航页</h1>
+        </div>
+    
+<main class="max">
+    <!--公告-->
+    <div class="notice flex">
+        <i class="fan son-gonggao"></i>
+        <marquee><h2>本站收录网址均为正版官网 可放心访问</h2></marquee>
+        </div>
+    <!--个人资料-->
+<main class="app" id="sec-profile">
+       <div class="store">
+				<img class="store-img" style="border-radius:50%;" src="logo/1.jpg">
+				<div class="store-info">
+					<h3>MXYEPro</h3>
+					<p>做自己想做的事情</p>
+				</div>
+			</div>
+        </main>
+    <!--目录分组-->
+    <nav class="toc" id="toc">
+        <a class="toc-item toc-keep" href="#sec-profile" data-target="sec-profile">首页</a>
+        <a class="toc-item toc-keep" href="#sec-sites" data-target="sec-sites">视频直播</a>
+        <a class="toc-item" href="#sec-studio" data-target="sec-studio">在线视频</a>
+        <a class="toc-item" href="#sec-tools" data-target="sec-tools">工具</a>
+        <a class="toc-item" href="#sec-entertain" data-target="sec-entertain">娱乐</a>
+        <a class="toc-item" href="#sec-cloud" data-target="sec-cloud">云盘</a>
+        <a class="toc-item" href="#sec-download" data-target="sec-download">下载</a>
+        <a class="toc-item" href="#sec-about" data-target="sec-about">关于</a>
+        <button class="toc-toggle" id="tocToggle" type="button">收起</button>
+    </nav>
+    <!--大板块-->
+    <main class="app" id="sec-sites">
+        <div class="app-meta flex">
+            <h1><i class="fan son-xing"></i>短视频直播互动</h1>
+            <h2>国内主流短视频与直播平台</h2>
+            </div>
+        <ul class="flex">
+            <li class="app-item">
+                <a class="flex" target="_blank" href="https://www.douyin.com/" rel="bookmark">
+                    <img class="app-item-img" src="logo/douyin.png">
+                    <h1 class="app-item-title">抖音</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="https://www.kuaishou.com/" rel="bookmark">
+                    <img class="app-item-img" src="logo/kuaishou.png">
+                    <h1 class="app-item-title">快手</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="https://www.bilibili.com/" rel="bookmark">
+                    <img class="app-item-img" src="logo/bili.png">
+                    <h1 class="app-item-title">bilibli</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="https://www.huya.com/" rel="bookmark">
+                    <img class="app-item-img" src="logo/huya.png">
+                    <h1 class="app-item-title">虎牙直播</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="hhttps://www.douyu.com/" rel="bookmark">
+                    <img class="app-item-img" src="logo/douyu.png">
+                    <h1 class="app-item-title">斗鱼直播</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="https://www.yy.com/" rel="bookmark">
+                    <img class="app-item-img" src="logo/yy.png">
+                    <h1 class="app-item-title">YY语音（YY直播）</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="https://www.xiaohongshu.com/" rel="bookmark">
+                    <img class="app-item-img" src="logo/xiaohongshu.png">
+                    <h1 class="app-item-title">小红书</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">虚位以待</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            </ul>
+        </main>  
+    <!--大板块-->
+    <main class="app" id="sec-studio">
+        <div class="app-meta flex">
+            <h1><i class="fan son-xing"></i>在线视频</h1>
+            <h2>在线长视频平台</h2>
+            </div>
+        <ul class="flex">
+            <li class="app-item">
+                <a class="flex" target="_blank" href="https://www.iqiyi.com/" rel="bookmark">
+                    <img class="app-item-img" src="logo/aiqiyi.png">
+                    <h1 class="app-item-title">爱奇艺</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="https://v.qq.com/" rel="bookmark">
+                    <img class="app-item-img" src="logo/tengxun.png">
+                    <h1 class="app-item-title">腾讯视频</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="https://www.youku.com/" rel="bookmark">
+                    <img class="app-item-img" src="logo/youku.png">
+                    <h1 class="app-item-title">优酷视频</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="https://www.mgtv.com/" rel="bookmark">
+                    <img class="app-item-img" src="logo/mangguo.png">
+                    <h1 class="app-item-title">芒果TV</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="https://www.miguvideo.com/" rel="bookmark">
+                    <img class="app-item-img" src="logo/migu.png">
+                    <h1 class="app-item-title">咪咕视频</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="https://www.le.com/" rel="bookmark">
+                    <img class="app-item-img" src="logo/leshi.png">
+                    <h1 class="app-item-title">乐视视频</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="https://souhushipinb.com.cn/" rel="bookmark">
+                    <img class="app-item-img" src="logo/souhu.png">
+                    <h1 class="app-item-title">搜狐视频</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="https://yangshipin.cn/" rel="bookmark">
+                    <img class="app-item-img" src="logo/yang.png">
+                    <h1 class="app-item-title">央视频</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            </ul>
+        </main>
+    <!--工具-->
+    <main class="app" id="sec-tools">
+        <div class="app-meta flex">
+            <h1><i class="fan son-xing"></i>工具</h1>
+            <h2>常用在线工具</h2>
+            </div>
+        <ul class="flex">
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">工具箱</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">转换器</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">压缩器</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">截图</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">录屏</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">翻译</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">查询</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">格式转换</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            </ul>
+        </main>
+    <!--娱乐-->
+    <main class="app" id="sec-entertain">
+        <div class="app-meta flex">
+            <h1><i class="fan son-xing"></i>娱乐</h1>
+            <h2>休闲好去处</h2>
+            </div>
+        <ul class="flex">
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">影视</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">音乐</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">动漫</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">小说</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">游戏</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">直播</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">漫画</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">电台</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            </ul>
+        </main>
+    <!--云盘-->
+    <main class="app" id="sec-cloud">
+        <div class="app-meta flex">
+            <h1><i class="fan son-xing"></i>云盘</h1>
+            <h2>存储与分享</h2>
+            </div>
+        <ul class="flex">
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">网盘</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">下载库</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">资料库</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">备份盘</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">分享站</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">磁力库</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">资源库</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">收藏夹</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            </ul>
+        </main>
+    <!--下载-->
+    <main class="app" id="sec-download">
+        <div class="app-meta flex">
+            <h1><i class="fan son-xing"></i>下载</h1>
+            <h2>软件与资源</h2>
+            </div>
+        <ul class="flex">
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">软件</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">素材</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">壁纸</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">固件</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">插件</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">模型</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">字体</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            <li class="app-item">
+                <a class="flex" target="_blank" href="#" rel="bookmark">
+                    <img class="app-item-img" src="logo/1.jpg">
+                    <h1 class="app-item-title">工具包</h1>
+                    <i class="fan son-you"></i>
+                    </a>
+                </li>
+            </ul>
+        </main>
+    </main>
+    <!-- 统计开端 -->
+    <div style="display:none">
+    <script type="text/javascript">document.write(unescape("%3Cspan id='cnzz_stat_icon_1279645265'%3E%3C/span%3E%3Cscript src='https://s4.cnzz.com/z_stat.php%3Fid%3D1279645265' type='text/javascript'%3E%3C/script%3E"));</script>
+    </div>
+    <!-- 统计完毕-->
+
+    <!-- ===== 底部文字展示区 ===== -->
+    <div class="mtext" id="sec-about">
+        <div class="mtext-head"><i class="fan son-xing"></i>关于本站</div>
+        <div class="mtext-body">
+            <p>这里是镇北府的个人发布页，收录旗下小站、小店与云盘等常用地址。</p>
+            <p>做自己想做的事情，欢迎随缘到访。</p>
+        </div>
+        <div class="mtext-foot">2026-2027 © MXYEPro · 保留所有权利</div>
+
+    </div>
+
+    <!-- ===== 音乐播放器 ===== -->
+    <div class="mplayer" id="mplayer">
+        <div class="mp-progress" id="mpProgress"><i id="mpBar"></i></div>
+        <div class="mp-inner">
+            <div class="mp-cover" id="mpCover">♪</div>
+            <div class="mp-info">
+                <div class="mp-title" id="mpTitle">未选择歌曲</div>
+                <div class="mp-artist" id="mpArtist">点击播放开始</div>
+            </div>
+            <div class="mp-time" id="mpTime">00:00 / 00:00</div>
+            <div class="mp-ctrl">
+                <button class="mp-btn main" id="mpPlay" aria-label="播放/暂停">▶</button>
+            </div>
+        </div>
+        <audio id="bgmAudio" src="yeche.mp3" preload="auto" autoplay hidden></audio>
+    </div>
+
+</header>
+<script>
+// ===== 歌曲列表：把 src 换成你的音频地址即可 =====
+var songs = [
+    { title: "夜车", artist: "曾轶可", src: "yeche.mp3", cover: "" }
+];
+
+var audio = document.getElementById("bgmAudio");
+var idx = 0;
+var mplayer = document.getElementById("mplayer");
+var mpTitle = document.getElementById("mpTitle");
+var mpArtist = document.getElementById("mpArtist");
+var mpCover = document.getElementById("mpCover");
+var mpPlay = document.getElementById("mpPlay");
+var mpBar = document.getElementById("mpBar");
+var mpProgress = document.getElementById("mpProgress");
+var mpTime = document.getElementById("mpTime");
+
+function fmt(s){
+    if(isNaN(s)) s = 0;
+    var m = Math.floor(s/60), sec = Math.floor(s%60);
+    return (m<10?"0":"")+m + ":" + (sec<10?"0":"")+sec;
+}
+
+function loadSong(){
+    var s = songs[idx];
+    mpTitle.textContent = s.title;
+    mpArtist.textContent = s.artist;
+    mpCover.textContent = s.cover ? "" : "♪";
+    mpCover.style.background = s.cover ? "url('"+s.cover+"') center/cover" : "linear-gradient(135deg,#ffa3bc,#FEA802)";
+    audio.src = s.src;
+    mpBar.style.width = "0%";
+    mpTime.textContent = "00:00 / 00:00";
+}
+
+function togglePlay(){
+    if(!songs[idx].src){ alert("请先在脚本里填入歌曲音频地址"); return; }
+    if(audio.paused){
+        var p = audio.play();
+        if(p && p.catch){ p.catch(function(){ mpTime.textContent = "播放失败"; }); }
+    } else { audio.pause(); }
+}
+
+audio.addEventListener("play", function(){ mplayer.classList.add("playing"); mpPlay.textContent = "⏸"; });
+audio.addEventListener("pause", function(){ mplayer.classList.remove("playing"); mpPlay.textContent = "▶"; });
+audio.addEventListener("error", function(){ mpTime.textContent = "音频加载失败"; });
+audio.addEventListener("timeupdate", function(){
+    if(audio.duration){
+        mpBar.style.width = (audio.currentTime/audio.duration*100) + "%";
+        mpTime.textContent = fmt(audio.currentTime) + " / " + fmt(audio.duration);
+    }
+});
+
+mpPlay.addEventListener("click", togglePlay);
+mpProgress.addEventListener("click", function(e){
+    if(!audio.duration) return;
+    var rect = mpProgress.getBoundingClientRect();
+    var p = (e.clientX - rect.left) / rect.width;
+    audio.currentTime = p * audio.duration;
+});
+
+loadSong();
+
+// ===== 自动播放：页面加载即尝试；被浏览器拦截时，首次点击/触摸页面自动补播 =====
+function onFirstTap(){
+    audio.play();
+    document.removeEventListener("click", onFirstTap);
+    document.removeEventListener("touchstart", onFirstTap);
+}
+(function autoPlay(){
+    var p = audio.play();
+    if(p && p.catch){
+        p.catch(function(){
+            document.addEventListener("click", onFirstTap);
+            document.addEventListener("touchstart", onFirstTap);
+        });
+    }
+})();
+audio.addEventListener("play", function(){
+    document.removeEventListener("click", onFirstTap);
+    document.removeEventListener("touchstart", onFirstTap);
+});
+
+// ===== 目录分组：点击平滑滚动 + 滚动高亮 =====
+(function(){
+    var tocLinks = document.querySelectorAll("#toc a");
+    var sections = Array.prototype.map.call(tocLinks, function(a){
+        return document.getElementById(a.dataset.target);
+    });
+
+    tocLinks.forEach(function(a){
+        a.addEventListener("click", function(e){
+            e.preventDefault();
+            var el = document.getElementById(a.dataset.target);
+            if(el){ el.scrollIntoView({ behavior: "smooth", block: "start" }); }
+        });
+    });
+
+    var tocToggle = document.getElementById("tocToggle");
+    tocToggle.addEventListener("click", function(){
+        var collapsed = document.getElementById("toc").classList.toggle("collapsed");
+        tocToggle.textContent = collapsed ? "展开" : "收起";
+    });
+
+    function highlight(){
+        var pos = window.scrollY || document.documentElement.scrollTop;
+        var current = sections[0];
+        sections.forEach(function(sec){
+            if(sec && sec.offsetTop - 80 <= pos){ current = sec; }
+        });
+        tocLinks.forEach(function(a){
+            a.classList.toggle("active", a.dataset.target === current.id);
+        });
+    }
+    window.addEventListener("scroll", highlight);
+    highlight();
+})();
+</script>
+</body></html>
